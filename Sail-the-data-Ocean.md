@@ -16,13 +16,13 @@ To make it more interesting and also give you some control of the course while s
 * Follow high distance
 * hard search specification
 * Add sinus to the distance
-* * Sinus frequency
-* * Sinus multiplier
+  * Sinus frequency
+  * Sinus multiplier
 # Prompt Manipulation
 * Do summary of LLM prompt
 * Rephrase LLM prompt
-* * Generate the input Prompt too
-* * Rephrase Prompt
+  * Generate the input Prompt too
+  * Rephrase Prompt
 * Hard style Specification
 
 
