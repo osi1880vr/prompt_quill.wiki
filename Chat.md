@@ -9,7 +9,7 @@ With the checkbox Batch you get multiple prompts generated, one for your initial
 
 With the checkbox Summary you enable to create a summary of the generated prompt. Sometimes this is a little shorter and nicer formated. It will for sure give a different image. If it is better or not is up to you to decide. Prompt Quill is about exploration and not an exact science.
 
-What it also does is, if it finds negative prompt information in the sored prompt data it will also give you this information, for some of the prompts it will also tell which model from civitai might be a good match for your kind of prompt.
+What it also does is, if it finds negative prompt information in the stored prompt data it will also give you this information, for some of the prompts it will also tell which model from civitai might be a good match for your kind of prompt.
 
 As an example here I go with:
 
