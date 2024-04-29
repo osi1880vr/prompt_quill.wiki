@@ -1,0 +1,3 @@
+![image](https://github.com/osi1880vr/prompt_quill/assets/87379616/8816843f-4fcd-47d2-b42e-7217b0790f61)
+
+With the deep dive you get to see the entries that get fetched form the vector store, this should help you to understand how the output prompt was created by what data it did find. As you can see the found entries are far from the complexity Prompt Quill has generated to the input "a nice cat", that's as the LLM does create something out of what it finds it adds some creative process and so the output is more inspired from what it finds than just copy and paste or concatenate it together.
