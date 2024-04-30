@@ -1,13 +1,13 @@
 ![image](https://github.com/osi1880vr/prompt_quill/assets/87379616/e2c1f682-8ddd-42d0-a52a-73c425b82d7b)
 
 The Chat Tab (I may rename that sometime)
-Here you can manually explore your Prompts and create fantastic prompts out of a few simple words.
+Here you can manually explore your prompts and create fantastic prompts out of a few simple words.
 Just put your prompt into the input field at the bottom and submit, after a short time (depending on your GPU or CPU) you will get your output.
 
-You can use the Translate Checkbox if you like to enter your input in your native language, it will then get translated by a google service into english. 
-With the checkbox Batch you get multiple prompts generated, one for your initial prompt and one for each entry we fetched from the vector store. Usually we take 5 results from the vector data, so for each of this 5 we then run the process as if that entry was a input and generate a prompt from there again fetching 5 results from the vector store each time.
+You can use the _Translate_ Checkbox if you like to enter your input in your native language, it will then get translated by a google service into english. 
+With the checkbox _Batch_ you get multiple prompts generated, one for your initial prompt and one for each entry we fetched from the vector store. Usually we take 5 results from the vector data, so for each of this 5 we then run the process as if that entry was a input and generate a prompt from there again fetching 5 results from the vector store each time.
 
-With the checkbox Summary you enable to create a summary of the generated prompt. Sometimes this is a little shorter and nicer formated. It will for sure give a different image. If it is better or not is up to you to decide. Prompt Quill is about exploration and not an exact science.
+With the checkbox _Summary_ you enable to create a summary of the generated prompt. Sometimes this is a little shorter and nicer formated. It will for sure give a different image. If it is better or not is up to you to decide. Prompt Quill is about exploration and not an exact science.
 
 What it also does is, if it finds negative prompt information in the stored prompt data it will also give you this information, for some of the prompts it will also tell which model from civitai might be a good match for your kind of prompt.
 
