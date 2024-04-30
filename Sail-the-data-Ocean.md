@@ -59,6 +59,19 @@ That's the prompt that gets injected into the LLM prompt. The LLM is told that t
 
 (please don't mind this is still highly experimental)
 
+see what the rephrasing does to your prompt and image
+
+![txt2img-20240430-175310-0](https://github.com/osi1880vr/prompt_quill/assets/87379616/a64d4cad-4a1f-4836-ad0d-525eeba68fa0)
+
+_Create an enchanting illustration of cloudworld, where the ethereal cloud palace floats above the cloude buildings, all bathed in the soft glow of the setting sun. The palace, adorned with intricate carvings and delicate filigree, appears as if carved from the very clouds themselves. The cloude buildings, with their gentle curves and rounded edges, blend seamlessly into the skyline. The entire scene exudes an air of tranquility and serenity, making it the perfect paradise for those seeking refuge from the hustle and bustle of the world below. The artwork is rendered in high-definition, with every cloud and carving captured in intricate detail, evoking the dreamlike quality of this magical realm. The scene is bathed in the warm glow of the setting sun, casting long shadows on the ground below and illuminating the palace and buildings with a soft, golden light. The quality of the _
+
+And here the image and prompt after the rephrasing:
+
+![txt2img-20240430-175329-0](https://github.com/osi1880vr/prompt_quill/assets/87379616/9aa1aefd-76a6-41a5-8a99-d7fba3f488df)
+
+_In the ethereal realm of cloudworld, a woman with a serene expression sits in a plush office chair, her posture impeccable. The office, nestled within the cloude buildings, boasts panoramic views of the cloud-filled skyline. Delicate filigree carvings adorn the walls, blending seamlessly with the clouds outside. The woman's attire is professional yet comfortable, and she clutches a steaming cup of tea in her hands. The sun casts a warm glow over the scene, bathing the office in a soft, golden light. The woman appears lost in thought, her gaze fixed on the horizon, where the ethereal cloud palace floats majestically above the clouds. Despite the hustle and bustle of the world below, this office in the sky offers a tranquil refuge for the woman to focus on her work and find inspiration in the magical realm of cloud_
+
+
 ## Hard style Specification
 This gives you some extra control about style or adding loras or what ever you like to add. The text you put here is concatenated in front of the LLM prompt (style)(prompt)
 
